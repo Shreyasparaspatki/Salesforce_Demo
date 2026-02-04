@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="Content-type" content="text/html; charset=UTF-8">
+    <title>Web To Lead</title>
+
+    <link rel="stylesheet" href="webtolead.css">
+</head>
+
+<body>
+
+<form action="https://webto.salesforce.com/servlet/servlet.WebToLead?encoding=UTF-8&orgId=00Dg5000004M5Af"
+      method="POST">
+
+    <input type="hidden" name="oid" value="00Dg5000004M5Af">
+    <input type="hidden" name="retURL" value="http://google.com">
+
+    <h2>Contact Us</h2>
+
+    <label>First Name</label>
+    <input type="text" name="first_name" maxlength="40">
+
+    <label>Last Name</label>
+    <input type="text" name="last_name" maxlength="80">
+
+    <label>Email</label>
+    <input type="email" name="email" maxlength="80">
+
+    <label>Company</label>
+    <input type="text" name="company" maxlength="40">
+
+    <!-- Lead Products Section -->
+    <div class="product-section">
+        <p class="product-title">Lead Products</p>
+
+        <label class="checkbox-item">
+            <input type="checkbox" name="00Ng5000008bfb4" value="Cocoa Powders">
+            Cocoa Powders
+        </label>
+
+        <label class="checkbox-item">
+            <input type="checkbox" name="00Ng5000008bfb4" value="Milk Powders">
+            Milk Powders
+        </label>
+
+        <label class="checkbox-item">
+            <input type="checkbox" name="00Ng5000008bfb4" value="Dairy Fat">
+            Dairy Fat
+        </label>
+
+        <label class="checkbox-item">
+            <input type="checkbox" name="00Ng5000008bfb4" value="Proteins and Accessible Nutrition">
+            Proteins and Accessible Nutrition
+        </label>
+
+        <label class="checkbox-item">
+            <input type="checkbox" name="00Ng5000008bfb4" value="Peanut Paste">
+            Peanut Paste
+        </label>
+
+        <label class="checkbox-item">
+            <input type="checkbox" name="00Ng5000008bfb4" value="Real and Compound Chocolates">
+            Real and Compound Chocolates
+        </label>
+
+        <label class="checkbox-item">
+            <input type="checkbox" name="00Ng5000008bfb4" value="Vanilla, Cocoa and Coffee Extracts">
+            Vanilla, Cocoa and Coffee Extracts
+        </label>
+
+        <label class="checkbox-item">
+            <input type="checkbox" name="00Ng5000008bfb4" value="CheeseMaker">
+            CheeseMaker
+        </label>
+
+        <label class="checkbox-item">
+            <input type="checkbox" name="00Ng5000008bfb4" value="Coffee Creamer and Coconut Cream Powder">
+            Coffee Creamer and Coconut Cream Powder
+        </label>
+    </div>
+
+    <input type="submit" value="Submit">
+
+</form>
+
+</body>
+</html>
