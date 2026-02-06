@@ -1,94 +1,158 @@
+/* Page background */
 body {
     font-family: Arial, Helvetica, sans-serif;
-    background-color: #f4f6f9;
+    background: linear-gradient(135deg, #e9f2ff, #ffffff);
     margin: 0;
     padding: 0;
 }
 
 /* Form container */
 form {
-    max-width: 450px;
+    max-width: 520px;
     margin: 60px auto;
     background: #ffffff;
-    padding: 25px;
-    border-radius: 8px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-}
-
-/* Heading */
-h2 {
+    padding: 35px 30px;
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(0, 70, 150, 0.15);
     text-align: center;
-    margin-bottom: 20px;
-    color: #333;
 }
 
-/* Labels */
+/* ===== LOGO HIGHLIGHT STRIP ===== */
+.form-logo {
+    background: linear-gradient(135deg, #e3efff, #f7fbff);
+    padding: 22px 15px;
+    margin: -35px -30px 20px -30px;
+    border-radius: 14px 14px 0 0;
+    border-bottom: 2px solid #d6e6ff;
+    text-align: center;
+}
+
+.form-logo img {
+    max-width: 210px;
+    height: auto;
+    filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.12));
+    transition: transform 0.2s ease;
+}
+
+.form-logo img:hover {
+    transform: scale(1.03);
+}
+
+/* Main heading */
+h2 {
+    font-size: 26px;
+    font-weight: 800;
+    margin-bottom: 25px;
+    color: #1f3c88;
+    letter-spacing: 0.5px;
+}
+
+/* Field labels */
 label {
     display: block;
-    font-weight: 600;
-    margin-bottom: 6px;
-    color: #333;
+    text-align: center;
+    font-weight: 800;
+    font-size: 16px;
+    margin-bottom: 8px;
+    color: #1f3c88;
 }
 
-/* Inputs */
+/* Input fields */
 input[type="text"],
 input[type="email"] {
-    width: 100%;
-    padding: 10px;
-    margin-bottom: 16px;
-    border: 1px solid #ccc;
-    border-radius: 4px;
-    font-size: 14px;
+    width: 90%;
+    padding: 12px;
+    margin: 0 auto 20px;
+    display: block;
+    border: 2px solid #d0e2ff;
+    border-radius: 8px;
+    font-size: 15px;
+    background-color: #f9fcff;
+    transition: all 0.3s ease;
 }
 
-/* Lead Products section */
+/* Input focus */
+input[type="text"]:focus,
+input[type="email"]:focus {
+    border-color: #2a6df4;
+    background-color: #ffffff;
+    outline: none;
+}
+
+/* Product section */
 .product-section {
-    margin: 20px 0;
+    width: 95%;
+    margin: 25px auto;
     display: grid;
-    grid-template-columns: 1fr 1fr; /* 2 columns */
-    column-gap: 20px;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px 22px;
+    text-align: left;
 }
 
 /* Product title */
 .product-title {
-    grid-column: 1 / -1; /* full width */
-    font-weight: 700;
-    margin-bottom: 12px;
+    grid-column: 1 / -1;
+    font-size: 19px;
+    font-weight: 800;
+    color: #1f3c88;
+    text-align: center;
+    margin-bottom: 14px;
 }
 
 /* Checkbox items */
 .checkbox-item {
     display: flex;
     align-items: center;
-    margin-bottom: 10px;
-    font-weight: normal;
+    font-size: 14px;
     color: #333;
+    background: #f2f7ff;
+    padding: 8px 10px;
+    border-radius: 6px;
+    border: 1px solid #d6e6ff;
 }
 
-/* Checkbox spacing */
+/* Checkbox */
 .checkbox-item input {
     margin-right: 8px;
+    width: 16px;
+    height: 16px;
+    accent-color: #2a6df4;
 }
 
 /* Submit button */
 input[type="submit"] {
     width: 100%;
-    padding: 12px;
-    background-color: #0176d3;
+    padding: 14px;
+    margin-top: 20px;
+    background: linear-gradient(135deg, #2a6df4, #1f3c88);
     color: #ffffff;
     border: none;
-    border-radius: 4px;
-    font-size: 16px;
-    font-weight: bold;
+    border-radius: 10px;
+    font-size: 17px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
     cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
+/* Button hover */
 input[type="submit"]:hover {
-    background-color: #015fb8;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(42, 109, 244, 0.35);
 }
 
-/* Mobile view – single column */
+/* Mobile responsive */
 @media (max-width: 600px) {
+    form {
+        margin: 30px 15px;
+        padding: 25px 20px;
+    }
+
+    input[type="text"],
+    input[type="email"] {
+        width: 100%;
+    }
+
     .product-section {
         grid-template-columns: 1fr;
     }

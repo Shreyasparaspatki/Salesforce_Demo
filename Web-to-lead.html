@@ -1,88 +1,136 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="Content-type" content="text/html; charset=UTF-8">
-    <title>Web To Lead</title>
+    <title>Contact Us</title>
 
     <link rel="stylesheet" href="webtolead.css">
 </head>
 
 <body>
 
-<form action="https://webto.salesforce.com/servlet/servlet.WebToLead?encoding=UTF-8&orgId=00Dg5000004M5Af"
-      method="POST">
+    <form action="https://webto.salesforce.com/servlet/servlet.WebToLead?encoding=UTF-8&orgId=00Dg5000004M5Af"
+        method="POST">
 
-    <input type="hidden" name="oid" value="00Dg5000004M5Af">
-    <input type="hidden" name="retURL" value="http://google.com">
+        <input type="hidden" name="oid" value="00Dg5000004M5Af">
+        <input type="hidden" name="retURL" value="http://google.com">
 
-    <h2>Contact Us</h2>
+        <!-- Logo -->
+        <div class="form-logo">
+            <img src="comquest-logo.png" alt="Company Logo">
+        </div>
 
-    <label>First Name</label>
-    <input type="text" name="first_name" maxlength="40">
+        <h2>CONTACT US</h2>
 
-    <label>Last Name</label>
-    <input type="text" name="last_name" maxlength="80">
+        <label>First Name</label>
+        <input type="text" name="first_name" required>
 
-    <label>Email</label>
-    <input type="email" name="email" maxlength="80">
+        <label>Last Name</label>
+        <input type="text" name="last_name" required>
 
-    <label>Company</label>
-    <input type="text" name="company" maxlength="40">
+        <label>Email</label>
+        <input type="email" name="email" required>
 
-    <!-- Lead Products Section -->
-    <div class="product-section">
-        <p class="product-title">Lead Products</p>
+        <label>Company</label>
+        <input type="text" name="company" required>
 
-        <label class="checkbox-item">
-            <input type="checkbox" name="00Ng5000008bfb4" value="Cocoa Powders">
-            Cocoa Powders
-        </label>
+        <!-- PRODUCTS -->
+        <div class="product-section">
 
-        <label class="checkbox-item">
-            <input type="checkbox" name="00Ng5000008bfb4" value="Milk Powders">
-            Milk Powders
-        </label>
+            <p class="product-title">Interested Products</p>
 
-        <label class="checkbox-item">
-            <input type="checkbox" name="00Ng5000008bfb4" value="Dairy Fat">
-            Dairy Fat
-        </label>
+            <label class="checkbox-item">
+                <input type="checkbox" name="00Ng5000008bfb4" value="Cocoa Powders">
+                Cocoa Powders
+            </label>
 
-        <label class="checkbox-item">
-            <input type="checkbox" name="00Ng5000008bfb4" value="Proteins and Accessible Nutrition">
-            Proteins and Accessible Nutrition
-        </label>
+            <label class="checkbox-item">
+                <input type="checkbox" name="00Ng5000008bfb4" value="Milk Powders">
+                Milk Powders
+            </label>
 
-        <label class="checkbox-item">
-            <input type="checkbox" name="00Ng5000008bfb4" value="Peanut Paste">
-            Peanut Paste
-        </label>
+            <label class="checkbox-item">
+                <input type="checkbox" name="00Ng5000008bfb4" value="Dairy Fat">
+                Dairy Fat
+            </label>
 
-        <label class="checkbox-item">
-            <input type="checkbox" name="00Ng5000008bfb4" value="Real and Compound Chocolates">
-            Real and Compound Chocolates
-        </label>
+            <label class="checkbox-item">
+                <input type="checkbox" name="00Ng5000008bfb4" value="Proteins and Accessible Nutrition">
+                Proteins & Nutrition
+            </label>
 
-        <label class="checkbox-item">
-            <input type="checkbox" name="00Ng5000008bfb4" value="Vanilla, Cocoa and Coffee Extracts">
-            Vanilla, Cocoa and Coffee Extracts
-        </label>
+            <label class="checkbox-item">
+                <input type="checkbox" name="00Ng5000008bfb4" value="Peanut Paste">
+                Peanut Paste
+            </label>
 
-        <label class="checkbox-item">
-            <input type="checkbox" name="00Ng5000008bfb4" value="CheeseMaker">
-            CheeseMaker
-        </label>
+            <label class="checkbox-item">
+                <input type="checkbox" name="00Ng5000008bfb4" value="Real and Compound Chocolates">
+                Real & Compound Chocolates
+            </label>
 
-        <label class="checkbox-item">
-            <input type="checkbox" name="00Ng5000008bfb4" value="Coffee Creamer and Coconut Cream Powder">
-            Coffee Creamer and Coconut Cream Powder
-        </label>
-    </div>
+            <label class="checkbox-item">
+                <input type="checkbox" name="00Ng5000008bfb4" value="Vanilla, Cocoa and Coffee Extracts">
+                Vanilla, Cocoa & Coffee
+            </label>
 
-    <input type="submit" value="Submit">
+            <label class="checkbox-item">
+                <input type="checkbox" name="00Ng5000008bfb4" value="CheeseMaker">
+                CheeseMaker
+            </label>
 
-</form>
+            <label class="checkbox-item">
+                <input type="checkbox" name="00Ng5000008bfb4" value="Coffee Creamer and Coconut Cream Powder">
+                Coffee Creamer & Coconut Cream
+            </label>
+
+            <!-- OTHER PRODUCT -->
+            <label class="checkbox-item">
+                <input type="checkbox" id="otherCheckbox" name="00Ng5000008bfb4" value="Other">
+                Other Products
+            </label>
+
+        </div>
+
+        
+        <div id="otherBox" style="display:none; margin-top:15px;">
+
+            <label>Other Product Details</label>
+            <p>Need something else? Could you please share the details with us?</p>
+
+            <input type="text" id="otherInput" name="00Ng5000008hEpV" maxlength="255">
+
+        </div>
+
+        <input type="submit" value="Submit">
+
+    </form>
+
+    <!-- Logic for Other Products -->
+    <script>
+
+        const otherCheckbox = document.getElementById("otherCheckbox");
+        const otherBox = document.getElementById("otherBox");
+        const otherInput = document.getElementById("otherInput");
+
+        otherCheckbox.addEventListener("change", function () {
+
+            if (this.checked) {
+                otherBox.style.display = "block";
+                otherInput.required = true;
+                otherInput.focus();
+            }
+            else {
+                otherBox.style.display = "none";
+                otherInput.required = false;
+                otherInput.value = "";
+            }
+        });
+
+    </script>
 
 </body>
+
 </html>
